@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T04:01:53+06:00",
+  "updated": "2027-01-02T11:31:24+06:00",
   "phones": [
     {
       "name": "Vivo X300 5G",
@@ -22,7 +22,7 @@
           "rom": "256GB",
           "variant": "china",
           "price": 79999,
-          "checked": "2027-01-02T04:01:53+06:00"
+          "checked": "2027-01-02T11:31:24+06:00"
         },
         {
           "shop": "Like Telecom",
@@ -31,7 +31,7 @@
           "rom": "256GB",
           "variant": "china",
           "price": 80999,
-          "checked": "2027-01-02T04:01:53+06:00"
+          "checked": "2027-01-02T11:31:24+06:00"
         },
         {
           "shop": "Rio International",
@@ -40,7 +40,7 @@
           "rom": "256GB",
           "variant": "china",
           "price": 79999,
-          "checked": "2027-01-02T04:01:53+06:00"
+          "checked": "2027-01-02T11:31:24+06:00"
         },
         {
           "shop": "Apple Gadgets BD",
@@ -49,7 +49,7 @@
           "rom": "256GB",
           "variant": "china",
           "price": 83499,
-          "checked": "2027-01-02T04:01:53+06:00"
+          "checked": "2027-01-02T11:31:24+06:00"
         },
         {
           "shop": "Sumash Tech",
@@ -68,7 +68,7 @@
           "rom": "256GB",
           "variant": "china",
           "price": 85090,
-          "checked": "2027-01-02T04:01:53+06:00"
+          "checked": "2027-01-02T11:31:24+06:00"
         }
       ]
     }
